@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "confluence": {
+      "command": "node",
+      "args": ["/Users/kaique/Desktop/claro/mcp-confluence/dist/index.js"],
+      "env": {
+        "CONFLUENCE_DOMAIN": "https://clarodigital.atlassian.net",
+        "CONFLUENCE_API_TOKEN": "SEU_TOKEN_AQUI",
+        "CONFLUENCE_EMAIL": "seu-email@clarodigital.com"
+      }
+    }
+  }
+}
