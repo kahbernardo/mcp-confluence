@@ -1,4 +1,4 @@
-# 🚀 MCP Confluence - Claro Digital
+# 🚀 MCP Confluence
 
 > **Model Context Protocol (MCP) Server** para integração completa com o Confluence da Atlassian
 
@@ -9,7 +9,7 @@
 
 ## 📖 Sobre o Projeto
 
-Este é um **servidor MCP (Model Context Protocol)** que permite integração direta entre o **Cursor IDE** e o **Confluence da Claro Digital**. Com ele, você pode gerenciar páginas, espaços e conteúdo do Confluence diretamente através de comandos naturais no Cursor.
+Este é um **servidor MCP (Model Context Protocol)** que permite integração direta entre o **Cursor IDE** e o **Confluence**. Com ele, você pode gerenciar páginas, espaços e conteúdo do Confluence diretamente através de comandos naturais no Cursor.
 
 ### 🎯 **Por que usar?**
 
@@ -68,7 +68,7 @@ Este é um **servidor MCP (Model Context Protocol)** que permite integração di
 
 - [Node.js](https://nodejs.org/) (versão 18 ou superior)
 - [npm](https://www.npmjs.com/) ou [yarn](https://yarnpkg.com/)
-- Acesso ao Confluence da Claro Digital
+- Acesso ao Confluence
 - Token de API do Confluence
 
 ### 🚀 **Instalação**
@@ -91,9 +91,9 @@ cp env.example .env
 
 4. **Edite o arquivo `.env`**
 ```env
-CONFLUENCE_DOMAIN=https://clarodigital.atlassian.net
+CONFLUENCE_DOMAIN=https://your-domain.atlassian.net
 CONFLUENCE_API_TOKEN=SEU_TOKEN_AQUI
-CONFLUENCE_EMAIL=seu-email@clarodigital.com
+CONFLUENCE_EMAIL=seu-email@your-domain.com
 ```
 
 5. **Compile o projeto**
@@ -129,9 +129,9 @@ npm run build
          "command": "node",
          "args": ["/caminho/completo/para/mcp-confluence/dist/index.js"],
          "env": {
-           "CONFLUENCE_DOMAIN": "https://clarodigital.atlassian.net",
+           "CONFLUENCE_DOMAIN": "https://your-domain.atlassian.net",
            "CONFLUENCE_API_TOKEN": "SEU_TOKEN_AQUI",
-           "CONFLUENCE_EMAIL": "seu-email@clarodigital.com"
+           "CONFLUENCE_EMAIL": "seu-email@your-domain.com"
          }
        }
      }
@@ -141,7 +141,7 @@ npm run build
 4. **Substitua os valores**
    - `/caminho/completo/para/mcp-confluence` → Caminho real do projeto
    - `SEU_TOKEN_AQUI` → Seu token de API
-   - `seu-email@clarodigital.com` → Seu email real
+   - `seu-email@your-domain.com` → Seu email real
 
 5. **Reinicie o Cursor**
    - Feche e abra o Cursor para aplicar as configurações
@@ -153,11 +153,11 @@ npm run build
   "mcpServers": {
     "confluence": {
       "command": "node",
-      "args": ["/Users/kaique/Desktop/claro/mcp-confluence/dist/index.js"],
+      "args": ["/caminho/completo/para/mcp-confluence/dist/index.js"],
       "env": {
-        "CONFLUENCE_DOMAIN": "https://clarodigital.atlassian.net",
+        "CONFLUENCE_DOMAIN": "https://your-domain.atlassian.net",
         "CONFLUENCE_API_TOKEN": "SEU_TOKEN_AQUI",
-        "CONFLUENCE_EMAIL": "kaique@clarodigital.com"
+        "CONFLUENCE_EMAIL": "seu-email@your-domain.com"
       }
     }
   }
@@ -270,7 +270,7 @@ Este MCP utiliza a **[API REST do Confluence](https://developer.atlassian.com/cl
 ### 🔐 **Autenticação**
 
 - **Método**: Basic Authentication
-- **Username**: Email da Claro Digital
+- **Username**: Email corporativo
 - **Password**: Token de API do Atlassian
 - **Segurança**: HTTPS obrigatório
 
@@ -289,7 +289,7 @@ Este MCP utiliza a **[API REST do Confluence](https://developer.atlassian.com/cl
 - 🔐 **Nunca commite** o arquivo `.env` no repositório
 - 🔑 **Use tokens específicos** para este projeto
 - 🗑️ **Revogue tokens** não utilizados
-- 📧 **Use email corporativo** da Claro Digital
+- 📧 **Use email corporativo** da sua organização
 - 🔄 **Atualize tokens** regularmente
 
 ### 🚨 **Importante**
@@ -303,7 +303,7 @@ Este MCP utiliza a **[API REST do Confluence](https://developer.atlassian.com/cl
 - 📖 **Documentação**: [API REST do Confluence](https://developer.atlassian.com/cloud/confluence/rest/v1/intro/)
 - 🐛 **Issues**: Abra uma issue no repositório
 - 💬 **Discussões**: Use as discussões do GitHub
-- 📧 **Contato**: kaique@clarodigital.com
+- 📧 **Contato**: seu-email@your-domain.com
 
 ### 🛠️ **Problemas Comuns**
 
@@ -340,8 +340,8 @@ Este projeto está licenciado sob a **MIT License** - veja o arquivo [LICENSE](L
 
 <div align="center">
 
-**Desenvolvido com ❤️ para a Claro Digital**
+**Desenvolvido com ❤️ para a comunidade MCP**
 
-[![Claro Digital](https://img.shields.io/badge/Claro%20Digital-FF6B35?style=for-the-badge&logo=claro&logoColor=white)](https://www.claro.com.br/)
+[![MCP](https://img.shields.io/badge/MCP-Protocol-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://modelcontextprotocol.io/)
 
 </div>

@@ -14,7 +14,7 @@ dotenv.config();
 
 // Configuração do Confluence
 const config: ConfluenceConfig = {
-  domain: process.env.CONFLUENCE_DOMAIN || 'https://clarodigital.atlassian.net',
+  domain: process.env.CONFLUENCE_DOMAIN || 'https://your-domain.atlassian.net',
   apiToken: process.env.CONFLUENCE_API_TOKEN || '',
   email: process.env.CONFLUENCE_EMAIL || ''
 };

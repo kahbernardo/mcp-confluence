@@ -8,10 +8,14 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts",
-    "watch": "tsx watch src/index.ts"
+    "watch": "tsx watch src/index.ts",
+    "mcp:start": "./start-mcp.sh",
+    "mcp:stop": "pkill -f 'node dist/index.js'",
+    "mcp:restart": "npm run mcp:stop && sleep 2 && npm run mcp:start",
+    "mcp:status": "pgrep -f 'node dist/index.js' && echo '✅ MCP está rodando' || echo '❌ MCP não está rodando'"
   },
   "keywords": ["mcp", "confluence", "atlassian"],
-  "author": "Claro Digital",
+  "author": "MCP Confluence Team",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.4.0",

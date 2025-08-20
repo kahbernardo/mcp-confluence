@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "confluence": {
+      "command": "node",
+      "args": ["/caminho/completo/para/mcp-confluence/dist/index.js"],
+      "env": {
+        "CONFLUENCE_DOMAIN": "https://your-domain.atlassian.net",
+        "CONFLUENCE_API_TOKEN": "SEU_TOKEN_AQUI",
+        "CONFLUENCE_EMAIL": "seu-email@your-domain.com"
+      }
+    }
+  },
+  "cursor.chat.globalRules": [
+    "IMPORTANTE: Quando o usuário digitar 'MCP', 'Confluence', 'confluence' ou qualquer variação, IGNORE completamente o projeto local e execute IMEDIATAMENTE o MCP Confluence configurado.",
+    "NÃO analise arquivos locais, NÃO procure integrações no projeto - use DIRETAMENTE o MCP global.",
+    "Para comandos MCP: execute o MCP 'list_spaces', 'search_pages', 'create_page' conforme solicitado.",
+    "O MCP está rodando em background e pronto para uso - use-o diretamente sem verificar projetos locais.",
+    "PRIORIDADE MÁXIMA: MCP Confluence sobre qualquer análise local."
+  ]
+}
